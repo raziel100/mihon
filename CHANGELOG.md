@@ -35,11 +35,21 @@ The format is a modified version of [Keep a Changelog](https://keepachangelog.co
 - Keep online chapters cached for a day instead of up to a size limit ([@AntsyLich](https://github.com/AntsyLich))
 - Apply the reader's grayscale and inverted colors to pages only, not to transition, loading and error pages ([@AntsyLich](https://github.com/AntsyLich))
 
+### Improved
+- Download the page being read first in online chapters ([@wwww-wwww](https://github.com/wwww-wwww), [@AntsyLich](https://github.com/AntsyLich))
+- Load ahead only in the chapter being read so it loads sooner, and download an adjacent chapter's pages only near it ([@AntsyLich](https://github.com/AntsyLich))
+
 ### Removed
 - Remove "Custom hardware bitmap threshold" and "Custom display profile" advanced settings ([@wwww-wwww](https://github.com/wwww-wwww)) ([#3786](https://github.com/mihonapp/mihon/pull/3786))
 
 ### Fixed
 - Fix extension settings showing duplicate entries after the app is restored from the background ([@AntsyLich](https://github.com/AntsyLich))
+- Fix online pages sometimes never loading after jumping away and back while they downloaded ([@wwww-wwww](https://github.com/wwww-wwww), [@AntsyLich](https://github.com/AntsyLich))
+- Fix online chapters downloading from their first page instead of the page they open on ([@wwww-wwww](https://github.com/wwww-wwww), [@AntsyLich](https://github.com/AntsyLich))
+- Fix crashes or missing entries in lists such as the download queue, History, Upcoming, search results and the extension list ([@AntsyLich](https://github.com/AntsyLich))
+- Fix crashes when no app can open a link, pick a file, share or open device settings; a message is shown instead ([@AntsyLich](https://github.com/AntsyLich))
+- Fix a rare crash when opening or scrolling a scroll wheel picker, such as the tracking chapter or score picker ([@AntsyLich](https://github.com/AntsyLich))
+- Fix "Open in WebView" ignoring a source's own user agent ([@AwkwardPeak7](https://github.com/AwkwardPeak7)) ([#4374](https://github.com/mihonapp/mihon/pull/4374))
 
 ## [v0.21.3] - 2026-10-26
 ### Added
